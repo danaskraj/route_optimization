@@ -1,0 +1,17 @@
+requests
+geopy
+streamlit
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+playwright
+yfinance
+openpyxl
+xlrd
+folium
+xgboost
+prophet
+pmdarima
+optuna
